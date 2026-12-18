@@ -1,10 +1,35 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0D0D0F">
 <title>KLEP</title>
-<style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;line-height:1.6;color:#222}a{color:#0b5cd5}</style></head>
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:dark;--fundo:#0D0D0F;--texto:#EFEBE7;--suave:#B4AFA9;--laser:#FB501B;--linha:#2A2A2E}
+@media (prefers-color-scheme:light){:root{color-scheme:light;--fundo:#F2F2F7;--texto:#1C1C1E;--suave:#55555A;--laser:#C93A0A;--linha:#D4D4DA}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.faixa{height:6px;background:var(--laser)}
+main{max-width:40rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header{display:flex;align-items:center;gap:.9rem;margin-bottom:2rem}
+.logo{width:56px;height:56px;flex:none;color:var(--texto)}
+.marca{font-size:1.1rem;letter-spacing:.28em;font-weight:700;margin:0}
+h1{font-size:2rem;line-height:1.2;margin:0 0 1rem}
+h2{font-size:1.2rem;margin:2rem 0 .4rem;padding-top:1.2rem;border-top:1px solid var(--linha)}
+p{margin:.6rem 0}
+a{color:var(--laser);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--laser);outline-offset:3px;border-radius:2px}
+.suave{color:var(--suave)}
+.botao{display:inline-block;margin-top:1rem;padding:.7rem 1.1rem;min-height:44px;border:1px solid var(--laser);border-radius:10px;text-decoration:none;font-weight:600}
+footer{margin-top:3rem;color:var(--suave);font-size:.9rem}
+</style></head>
 <body>
-<h1>KLEP</h1>
+<div class="faixa" aria-hidden="true"></div>
+<main>
+<header><svg class="logo" viewBox="0 0 400 400" role="img" aria-label="KLEP" color="#EFEBE7"><path fill="currentColor" d="M0,12c0,-6.6 5.4,-12 12,-12h100c6.6,0 12,5.4 12,12v121.51472c0,7.9669 4.60919,9.87609 10.24264,4.24264l134.24264,-134.24264c1.9331,-1.9331 5.75147,-3.51472 8.48528,-3.51472h114.55708c4.6598,0 8.47236,3.81256 8.47236,8.47236v3.58652c0,2.73381 -1.58162,6.55219 -3.51472,8.48528l-177.16657,177.16657c-2.3591,2.3591 -2.33812,6.19823 0.04663,8.5314l177.0267,173.19848c1.98438,1.94147 3.60797,5.80135 3.60797,8.57752v3.50951c0,4.6598 -3.81256,8.47236 -8.47236,8.47236h-118.55708c-2.73381,0 -6.55219,-1.58162 -8.48528,-3.51472l-130.24264,-130.24264c-5.63345,-5.63345 -10.24264,-3.72426 -10.24264,4.24264v117.51472c0,6.6 -5.4,12 -12,12h-100c-6.6,0 -12,-5.4 -12,-12z"/><path fill="#FB501B" d="M236.34549,206.24202c-2.39002,-2.33311 -2.41316,-6.17435 -0.05142,-8.53609l153.46329,-153.46329c5.63345,-5.63345 10.24264,-3.72426 10.24264,4.24264v303.2727c0,7.83311 -4.58605,9.76516 -10.19122,4.29345z"/></svg><p class="marca">KLEP</p></header>
+<h1>Assistente interno da KLEP</h1>
 <p>A KLEP é um grupo de pequenos negócios (ingressos para eventos, sites, produção de vídeo e mais). Este endereço identifica o assistente interno que organiza as nossas caixas de e-mail e tarefas.</p>
 <p>O assistente é de <strong>uso privado dos sócios da KLEP</strong>. Não há cadastro nem login para o público.</p>
-<p><a href="privacidade.html">Política de privacidade</a></p>
+<p><a class="botao" href="privacidade.html">Política de privacidade</a></p>
+<footer>KLEP · uso privado dos sócios</footer>
+</main>
 </body></html>
